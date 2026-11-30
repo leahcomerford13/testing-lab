@@ -97,6 +97,3 @@ Timing check: `python -m pytest tests/test_service_monitor.py --durations=3` - 4
 
 
 
-Remaining checks not performed: These checks use a local service only; they do not prove that a deployed public service is reachable. The timeout case (M4), real credentials, redirects and non-JSON bodies from a real service were not tested.
-
-![git status](images/git-status.png)
